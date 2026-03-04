@@ -1,5 +1,5 @@
 import "./style.css";
-
+// Renderizado dinámico de Pokémon
 import { AxiosAdapter } from "./bases/pokeapi/api/http.adapter";
 import { PokemonService } from "./bases/pokeapi/service/pokemon.service";
 import type { PokemonBasic } from "./bases/pokeapi/interfaces/pokemon-list.interface";
